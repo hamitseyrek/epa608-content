@@ -1,0 +1,2588 @@
+{
+  "refrigerants": [
+    {
+      "id": "R-410A",
+      "name": "R-410A",
+      "chemicalName": "HFC-32 / HFC-125 (50/50)",
+      "refrigerantClass": "HFC",
+      "ashraeSafetyClass": "A1",
+      "epaPressureClass": "High-Pressure",
+      "gwp": 2088,
+      "odp": 0.0,
+      "cylinderColorHex": "#EC4899",
+      "cylinderColorName": "Rose (Legacy) / Gray-Yellow Recovery",
+      "cylinderThread": "Right-Hand (Standard)",
+      "isA2L": false,
+      "isZeotropic": false,
+      "glideF": 0.2,
+      "boilingPointF": -60.8,
+      "oilType": "POE",
+      "commonUse": "Residential & light commercial AC/heat pumps (phasing down under AIM Act)",
+      "fieldNote": "Operates ~60% higher pressure than R-22; requires DOT 4BA400/4BW400 recovery cylinders and 800+ psig hoses.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 25.5,
+          "dewPsia": 25.4
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 28.79,
+          "dewPsia": 28.67
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 32.43,
+          "dewPsia": 32.28
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 36.42,
+          "dewPsia": 36.25
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 40.8,
+          "dewPsia": 40.6
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 45.63,
+          "dewPsia": 45.4
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 50.9,
+          "dewPsia": 50.65
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 56.65,
+          "dewPsia": 56.37
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 62.9,
+          "dewPsia": 62.6
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 69.59,
+          "dewPsia": 69.27
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 76.84,
+          "dewPsia": 76.49
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 84.66,
+          "dewPsia": 84.29
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 93.1,
+          "dewPsia": 92.7
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 102.08,
+          "dewPsia": 101.66
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 111.72,
+          "dewPsia": 111.27
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 122.05,
+          "dewPsia": 121.57
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 133.1,
+          "dewPsia": 132.6
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 144.83,
+          "dewPsia": 144.3
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 157.34,
+          "dewPsia": 156.79
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 170.65,
+          "dewPsia": 170.07
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 184.8,
+          "dewPsia": 184.2
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 199.83,
+          "dewPsia": 199.19
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 215.77,
+          "dewPsia": 215.08
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 232.65,
+          "dewPsia": 231.9
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 250.5,
+          "dewPsia": 249.7
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 269.36,
+          "dewPsia": 268.51
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 289.25,
+          "dewPsia": 288.36
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 310.22,
+          "dewPsia": 309.28
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 332.3,
+          "dewPsia": 331.3
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 355.65,
+          "dewPsia": 354.61
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 380.2,
+          "dewPsia": 379.1
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 405.97,
+          "dewPsia": 404.82
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 433.0,
+          "dewPsia": 431.8
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 461.71,
+          "dewPsia": 460.44
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 491.79,
+          "dewPsia": 490.44
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 523.27,
+          "dewPsia": 521.85
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 556.2,
+          "dewPsia": 554.7
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 590.6,
+          "dewPsia": 589.01
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 626.5,
+          "dewPsia": 624.84
+        }
+      ]
+    },
+    {
+      "id": "R-454B",
+      "name": "R-454B",
+      "chemicalName": "HFC-32 / HFO-1234yf (68.9/31.1)",
+      "refrigerantClass": "HFC/HFO Blend",
+      "ashraeSafetyClass": "A2L",
+      "epaPressureClass": "High-Pressure",
+      "gwp": 466,
+      "odp": 0.0,
+      "cylinderColorHex": "#EF4444",
+      "cylinderColorName": "Light Blue-Gray w/ RED A2L Band",
+      "cylinderThread": "Left-Hand (Reverse Thread)",
+      "isA2L": true,
+      "isZeotropic": true,
+      "glideF": 2.7,
+      "boilingPointF": -59.6,
+      "oilType": "POE",
+      "commonUse": "2025+ AIM Act replacement for R-410A in ducted residential & commercial AC/heat pumps",
+      "fieldNote": "Mildly flammable A2L! Charge as LIQUID only, use LH cylinder adapter, spark-free recovery unit, and 400+ psig rated cylinder.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 25.1,
+          "dewPsia": 24.3
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 28.33,
+          "dewPsia": 27.42
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 31.89,
+          "dewPsia": 30.87
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 35.81,
+          "dewPsia": 34.65
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 40.1,
+          "dewPsia": 38.8
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 44.82,
+          "dewPsia": 43.42
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 49.98,
+          "dewPsia": 48.48
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 55.59,
+          "dewPsia": 53.99
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 61.7,
+          "dewPsia": 60.0
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 68.24,
+          "dewPsia": 66.36
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 75.32,
+          "dewPsia": 73.25
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 82.96,
+          "dewPsia": 80.69
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 91.2,
+          "dewPsia": 88.7
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 99.98,
+          "dewPsia": 97.21
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 109.4,
+          "dewPsia": 106.35
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 119.5,
+          "dewPsia": 116.13
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 130.3,
+          "dewPsia": 126.6
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 141.76,
+          "dewPsia": 137.74
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 153.98,
+          "dewPsia": 149.62
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 166.98,
+          "dewPsia": 162.26
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 180.8,
+          "dewPsia": 175.7
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 195.47,
+          "dewPsia": 189.96
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 211.02,
+          "dewPsia": 205.07
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 227.49,
+          "dewPsia": 221.08
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 244.9,
+          "dewPsia": 238.0
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 263.26,
+          "dewPsia": 255.87
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 282.62,
+          "dewPsia": 274.72
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 303.03,
+          "dewPsia": 294.59
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 324.5,
+          "dewPsia": 315.5
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 347.21,
+          "dewPsia": 337.57
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 371.08,
+          "dewPsia": 360.75
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 396.13,
+          "dewPsia": 385.08
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 422.4,
+          "dewPsia": 410.6
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 450.17,
+          "dewPsia": 437.65
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 479.26,
+          "dewPsia": 465.97
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 509.69,
+          "dewPsia": 495.61
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 541.5,
+          "dewPsia": 526.6
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 574.71,
+          "dewPsia": 558.95
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 609.37,
+          "dewPsia": 592.72
+        }
+      ]
+    },
+    {
+      "id": "R-32",
+      "name": "R-32",
+      "chemicalName": "Difluoromethane (HFC-32)",
+      "refrigerantClass": "HFC",
+      "ashraeSafetyClass": "A2L",
+      "epaPressureClass": "High-Pressure",
+      "gwp": 675,
+      "odp": 0.0,
+      "cylinderColorHex": "#DC2626",
+      "cylinderColorName": "Light Blue-Gray w/ RED A2L Band",
+      "cylinderThread": "Left-Hand (Reverse Thread)",
+      "isA2L": true,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": -61.0,
+      "oilType": "POE / PVE",
+      "commonUse": "Mini-splits, packaged units, and 2025+ low-GWP residential AC/heat pumps",
+      "fieldNote": "Single-component A2L (zero glide). Higher discharge temps than R-410A; requires LH cylinder adapter and A2L spark-free tools.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 25.8,
+          "dewPsia": 25.8
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 29.17,
+          "dewPsia": 29.17
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 32.9,
+          "dewPsia": 32.9
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 37.0,
+          "dewPsia": 37.0
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 41.5,
+          "dewPsia": 41.5
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 46.41,
+          "dewPsia": 46.41
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 51.78,
+          "dewPsia": 51.78
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 57.63,
+          "dewPsia": 57.63
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 64.0,
+          "dewPsia": 64.0
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 70.81,
+          "dewPsia": 70.81
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 78.17,
+          "dewPsia": 78.17
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 86.13,
+          "dewPsia": 86.13
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 94.7,
+          "dewPsia": 94.7
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 103.9,
+          "dewPsia": 103.9
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 113.77,
+          "dewPsia": 113.77
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 124.36,
+          "dewPsia": 124.36
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 135.7,
+          "dewPsia": 135.7
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 147.74,
+          "dewPsia": 147.74
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 160.58,
+          "dewPsia": 160.58
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 174.25,
+          "dewPsia": 174.25
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 188.8,
+          "dewPsia": 188.8
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 204.21,
+          "dewPsia": 204.21
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 220.56,
+          "dewPsia": 220.56
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 237.88,
+          "dewPsia": 237.88
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 256.2,
+          "dewPsia": 256.2
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 275.6,
+          "dewPsia": 275.6
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 296.07,
+          "dewPsia": 296.07
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 317.66,
+          "dewPsia": 317.66
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 340.4,
+          "dewPsia": 340.4
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 364.42,
+          "dewPsia": 364.42
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 389.67,
+          "dewPsia": 389.67
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 416.18,
+          "dewPsia": 416.18
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 444.0,
+          "dewPsia": 444.0
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 473.52,
+          "dewPsia": 473.52
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 504.45,
+          "dewPsia": 504.45
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 536.83,
+          "dewPsia": 536.83
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 570.7,
+          "dewPsia": 570.7
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 606.09,
+          "dewPsia": 606.09
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 643.04,
+          "dewPsia": 643.04
+        }
+      ]
+    },
+    {
+      "id": "R-22",
+      "name": "R-22",
+      "chemicalName": "Chlorodifluoromethane (HCFC-22)",
+      "refrigerantClass": "HCFC",
+      "ashraeSafetyClass": "A1",
+      "epaPressureClass": "High-Pressure",
+      "gwp": 1810,
+      "odp": 0.055,
+      "cylinderColorHex": "#22C55E",
+      "cylinderColorName": "Light Green (Legacy)",
+      "cylinderThread": "Right-Hand (Standard)",
+      "isA2L": false,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": -41.4,
+      "oilType": "Mineral Oil / AB",
+      "commonUse": "Legacy residential & commercial AC systems (production phased out Jan 1, 2020)",
+      "fieldNote": "Classic EPA 608 benchmark. Classified as High-Pressure under 40 CFR § 82.152 (~222 psia at 104°F).",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 15.2,
+          "dewPsia": 15.2
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 17.25,
+          "dewPsia": 17.25
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 19.52,
+          "dewPsia": 19.52
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 22.03,
+          "dewPsia": 22.03
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 24.8,
+          "dewPsia": 24.8
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 27.82,
+          "dewPsia": 27.82
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 31.13,
+          "dewPsia": 31.13
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 34.75,
+          "dewPsia": 34.75
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 38.7,
+          "dewPsia": 38.7
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 42.92,
+          "dewPsia": 42.92
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 47.49,
+          "dewPsia": 47.49
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 52.45,
+          "dewPsia": 52.45
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 57.8,
+          "dewPsia": 57.8
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 63.5,
+          "dewPsia": 63.5
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 69.64,
+          "dewPsia": 69.64
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 76.23,
+          "dewPsia": 76.23
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 83.3,
+          "dewPsia": 83.3
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 90.77,
+          "dewPsia": 90.77
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 98.75,
+          "dewPsia": 98.75
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 107.25,
+          "dewPsia": 107.25
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 116.3,
+          "dewPsia": 116.3
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 125.89,
+          "dewPsia": 125.89
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 136.08,
+          "dewPsia": 136.08
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 146.87,
+          "dewPsia": 146.87
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 158.3,
+          "dewPsia": 158.3
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 170.34,
+          "dewPsia": 170.34
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 183.06,
+          "dewPsia": 183.06
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 196.47,
+          "dewPsia": 196.47
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 210.6,
+          "dewPsia": 210.6
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 225.46,
+          "dewPsia": 225.46
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 241.08,
+          "dewPsia": 241.08
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 257.49,
+          "dewPsia": 257.49
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 274.7,
+          "dewPsia": 274.7
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 292.73,
+          "dewPsia": 292.73
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 311.61,
+          "dewPsia": 311.61
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 331.36,
+          "dewPsia": 331.36
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 352.0,
+          "dewPsia": 352.0
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 373.55,
+          "dewPsia": 373.55
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 396.03,
+          "dewPsia": 396.03
+        }
+      ]
+    },
+    {
+      "id": "R-134a",
+      "name": "R-134a",
+      "chemicalName": "1,1,1,2-Tetrafluoroethane (HFC-134a)",
+      "refrigerantClass": "HFC",
+      "ashraeSafetyClass": "A1",
+      "epaPressureClass": "Medium-Pressure",
+      "gwp": 1430,
+      "odp": 0.0,
+      "cylinderColorHex": "#38BDF8",
+      "cylinderColorName": "Light Sky Blue",
+      "cylinderThread": "Right-Hand (Standard)",
+      "isA2L": false,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": -14.9,
+      "oilType": "POE / PAG (MVAC)",
+      "commonUse": "Domestic refrigerators, medium-temp commercial refrigeration, medium-pressure chillers",
+      "fieldNote": "Classified as Medium-Pressure under 40 CFR § 82.152 (~147 psia at 104°F). Post-1993 evacuation: 10 in. Hg (<200 lb) or 15 in. Hg (≥200 lb).",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 7.43,
+          "dewPsia": 7.43
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 8.56,
+          "dewPsia": 8.56
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 9.84,
+          "dewPsia": 9.84
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 11.28,
+          "dewPsia": 11.28
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 12.88,
+          "dewPsia": 12.88
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 14.65,
+          "dewPsia": 14.65
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 16.61,
+          "dewPsia": 16.61
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 18.79,
+          "dewPsia": 18.79
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 21.2,
+          "dewPsia": 21.2
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 23.78,
+          "dewPsia": 23.78
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 26.61,
+          "dewPsia": 26.61
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 29.71,
+          "dewPsia": 29.71
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 33.1,
+          "dewPsia": 33.1
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 36.75,
+          "dewPsia": 36.75
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 40.72,
+          "dewPsia": 40.72
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 45.03,
+          "dewPsia": 45.03
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 49.7,
+          "dewPsia": 49.7
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 54.71,
+          "dewPsia": 54.71
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 60.12,
+          "dewPsia": 60.12
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 65.94,
+          "dewPsia": 65.94
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 72.2,
+          "dewPsia": 72.2
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 78.81,
+          "dewPsia": 78.81
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 85.88,
+          "dewPsia": 85.88
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 93.43,
+          "dewPsia": 93.43
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 101.5,
+          "dewPsia": 101.5
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 110.01,
+          "dewPsia": 110.01
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 119.07,
+          "dewPsia": 119.07
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 128.69,
+          "dewPsia": 128.69
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 138.9,
+          "dewPsia": 138.9
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 149.64,
+          "dewPsia": 149.64
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 161.01,
+          "dewPsia": 161.01
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 173.02,
+          "dewPsia": 173.02
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 185.7,
+          "dewPsia": 185.7
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 199.12,
+          "dewPsia": 199.12
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 213.26,
+          "dewPsia": 213.26
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 228.15,
+          "dewPsia": 228.15
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 243.8,
+          "dewPsia": 243.8
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 260.23,
+          "dewPsia": 260.23
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 277.48,
+          "dewPsia": 277.48
+        }
+      ]
+    },
+    {
+      "id": "R-404A",
+      "name": "R-404A",
+      "chemicalName": "R-125 / R-143a / R-134a (44/52/4)",
+      "refrigerantClass": "HFC Blend",
+      "ashraeSafetyClass": "A1",
+      "epaPressureClass": "High-Pressure",
+      "gwp": 3922,
+      "odp": 0.0,
+      "cylinderColorHex": "#F97316",
+      "cylinderColorName": "Orange",
+      "cylinderThread": "Right-Hand (Standard)",
+      "isA2L": false,
+      "isZeotropic": true,
+      "glideF": 1.3,
+      "boilingPointF": -51.6,
+      "oilType": "POE",
+      "commonUse": "Commercial low/medium-temp refrigeration, walk-in freezers, ice machines (very high GWP)",
+      "fieldNote": "Near-azeotropic zeotropic blend (charge as liquid). Being phased down rapidly due to ultra-high 3,922 GWP.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 19.6,
+          "dewPsia": 19.1
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 22.1,
+          "dewPsia": 21.57
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 24.86,
+          "dewPsia": 24.3
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 27.88,
+          "dewPsia": 27.31
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 31.2,
+          "dewPsia": 30.6
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 34.87,
+          "dewPsia": 34.24
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 38.88,
+          "dewPsia": 38.23
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 43.25,
+          "dewPsia": 42.57
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 48.0,
+          "dewPsia": 47.3
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 53.12,
+          "dewPsia": 52.33
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 58.66,
+          "dewPsia": 57.78
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 64.64,
+          "dewPsia": 63.66
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 71.1,
+          "dewPsia": 70.0
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 77.95,
+          "dewPsia": 76.76
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 85.3,
+          "dewPsia": 84.01
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 93.17,
+          "dewPsia": 91.78
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 101.6,
+          "dewPsia": 100.1
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 110.52,
+          "dewPsia": 108.9
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 120.03,
+          "dewPsia": 118.29
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 130.15,
+          "dewPsia": 128.28
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 140.9,
+          "dewPsia": 138.9
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 152.26,
+          "dewPsia": 150.16
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 164.3,
+          "dewPsia": 162.1
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 177.03,
+          "dewPsia": 174.74
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 190.5,
+          "dewPsia": 188.1
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 204.71,
+          "dewPsia": 202.09
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 219.7,
+          "dewPsia": 216.83
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 235.49,
+          "dewPsia": 232.36
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 252.1,
+          "dewPsia": 248.7
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 269.67,
+          "dewPsia": 266.29
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 288.13,
+          "dewPsia": 284.79
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 307.5,
+          "dewPsia": 304.21
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 327.8,
+          "dewPsia": 324.6
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 349.45,
+          "dewPsia": 346.07
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 372.14,
+          "dewPsia": 368.55
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 395.88,
+          "dewPsia": 392.09
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 420.7,
+          "dewPsia": 416.7
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 446.62,
+          "dewPsia": 442.4
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 473.68,
+          "dewPsia": 469.23
+        }
+      ]
+    },
+    {
+      "id": "R-407C",
+      "name": "R-407C",
+      "chemicalName": "R-32 / R-125 / R-134a (23/25/52)",
+      "refrigerantClass": "HFC Blend",
+      "ashraeSafetyClass": "A1",
+      "epaPressureClass": "High-Pressure",
+      "gwp": 1774,
+      "odp": 0.0,
+      "cylinderColorHex": "#92400E",
+      "cylinderColorName": "Medium Brown",
+      "cylinderThread": "Right-Hand (Standard)",
+      "isA2L": false,
+      "isZeotropic": true,
+      "glideF": 10.5,
+      "boilingPointF": -46.8,
+      "oilType": "POE",
+      "commonUse": "R-22 retrofit replacement in existing residential & commercial AC systems",
+      "fieldNote": "Large temperature glide (~10°F)! MUST charge as liquid. Use DEW point for Superheat and BUBBLE point for Subcooling.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 18.1,
+          "dewPsia": 12.93
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 20.44,
+          "dewPsia": 14.82
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 23.03,
+          "dewPsia": 16.93
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 25.88,
+          "dewPsia": 19.28
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 29.0,
+          "dewPsia": 21.9
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 32.41,
+          "dewPsia": 24.59
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 36.13,
+          "dewPsia": 27.54
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 40.19,
+          "dewPsia": 30.77
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 44.6,
+          "dewPsia": 34.3
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 49.44,
+          "dewPsia": 38.33
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 54.69,
+          "dewPsia": 42.75
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 60.37,
+          "dewPsia": 47.56
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 66.5,
+          "dewPsia": 52.8
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 72.98,
+          "dewPsia": 58.34
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 79.94,
+          "dewPsia": 64.34
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 87.4,
+          "dewPsia": 70.82
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 95.4,
+          "dewPsia": 77.8
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 103.94,
+          "dewPsia": 85.31
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 113.05,
+          "dewPsia": 93.38
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 122.76,
+          "dewPsia": 102.03
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 133.1,
+          "dewPsia": 111.3
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 143.98,
+          "dewPsia": 121.13
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 155.53,
+          "dewPsia": 131.62
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 167.76,
+          "dewPsia": 142.8
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 180.7,
+          "dewPsia": 154.7
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 194.51,
+          "dewPsia": 167.47
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 209.09,
+          "dewPsia": 181.05
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 224.48,
+          "dewPsia": 195.44
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 240.7,
+          "dewPsia": 210.7
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 257.84,
+          "dewPsia": 226.79
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 275.87,
+          "dewPsia": 243.8
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 294.81,
+          "dewPsia": 261.76
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 314.7,
+          "dewPsia": 280.7
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 335.92,
+          "dewPsia": 301.03
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 358.17,
+          "dewPsia": 322.45
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 381.49,
+          "dewPsia": 344.99
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 405.9,
+          "dewPsia": 368.7
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 431.42,
+          "dewPsia": 393.6
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 458.1,
+          "dewPsia": 419.73
+        }
+      ]
+    },
+    {
+      "id": "R-1234yf",
+      "name": "R-1234yf",
+      "chemicalName": "2,3,3,3-Tetrafluoropropene (HFO)",
+      "refrigerantClass": "HFO",
+      "ashraeSafetyClass": "A2L",
+      "epaPressureClass": "Medium-Pressure",
+      "gwp": 1,
+      "odp": 0.0,
+      "cylinderColorHex": "#E11D48",
+      "cylinderColorName": "Light Blue-Gray w/ RED A2L Band",
+      "cylinderThread": "Left-Hand (Reverse Thread)",
+      "isA2L": true,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": -21.0,
+      "oilType": "POE / ND-Oil",
+      "commonUse": "Low-GWP R-134a replacement, MVAC, and key blend component in R-454B & R-513A",
+      "fieldNote": "Ultra-low GWP (<1) HFO classified as A2L mildly flammable. Uses left-hand cylinder threads and spark-free tools.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 8.95,
+          "dewPsia": 8.95
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 10.23,
+          "dewPsia": 10.23
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 11.65,
+          "dewPsia": 11.65
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 13.24,
+          "dewPsia": 13.24
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 15.0,
+          "dewPsia": 15.0
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 16.91,
+          "dewPsia": 16.91
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 19.03,
+          "dewPsia": 19.03
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 21.35,
+          "dewPsia": 21.35
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 23.9,
+          "dewPsia": 23.9
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 26.62,
+          "dewPsia": 26.62
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 29.58,
+          "dewPsia": 29.58
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 32.8,
+          "dewPsia": 32.8
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 36.3,
+          "dewPsia": 36.3
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 40.03,
+          "dewPsia": 40.03
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 44.07,
+          "dewPsia": 44.07
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 48.42,
+          "dewPsia": 48.42
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 53.1,
+          "dewPsia": 53.1
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 58.07,
+          "dewPsia": 58.07
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 63.4,
+          "dewPsia": 63.4
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 69.11,
+          "dewPsia": 69.11
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 75.2,
+          "dewPsia": 75.2
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 81.67,
+          "dewPsia": 81.67
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 88.57,
+          "dewPsia": 88.57
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 95.91,
+          "dewPsia": 95.91
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 103.7,
+          "dewPsia": 103.7
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 111.95,
+          "dewPsia": 111.95
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 120.68,
+          "dewPsia": 120.68
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 129.93,
+          "dewPsia": 129.93
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 139.7,
+          "dewPsia": 139.7
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 149.91,
+          "dewPsia": 149.91
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 160.67,
+          "dewPsia": 160.67
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 171.99,
+          "dewPsia": 171.99
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 183.9,
+          "dewPsia": 183.9
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 196.57,
+          "dewPsia": 196.57
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 209.89,
+          "dewPsia": 209.89
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 223.85,
+          "dewPsia": 223.85
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 238.5,
+          "dewPsia": 238.5
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 253.83,
+          "dewPsia": 253.83
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 269.87,
+          "dewPsia": 269.87
+        }
+      ]
+    },
+    {
+      "id": "R-123",
+      "name": "R-123",
+      "chemicalName": "2,2-Dichloro-1,1,1-trifluoroethane (HCFC-123)",
+      "refrigerantClass": "HCFC",
+      "ashraeSafetyClass": "B1",
+      "epaPressureClass": "Low-Pressure",
+      "gwp": 77,
+      "odp": 0.02,
+      "cylinderColorHex": "#64748B",
+      "cylinderColorName": "Light Blue-Gray (Drum / Low-Press)",
+      "cylinderThread": "Standard / Drum Bung",
+      "isA2L": false,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": 82.1,
+      "oilType": "Mineral Oil",
+      "commonUse": "Large Type III low-pressure centrifugal chillers (operates in vacuum below 82°F)",
+      "fieldNote": "Type III centerpiece! Evacuate to 25 mm Hg absolute. Class B1 toxicity requires ASHRAE 15 vapor monitor. Max leak test: 10 psig (rupture disk: 15 psig).",
+      "points": [
+        {
+          "tempF": -20,
+          "bubblePsia": 0.99,
+          "dewPsia": 0.99
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 1.19,
+          "dewPsia": 1.19
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 1.41,
+          "dewPsia": 1.41
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 1.67,
+          "dewPsia": 1.67
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 1.98,
+          "dewPsia": 1.98
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 2.28,
+          "dewPsia": 2.28
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 2.63,
+          "dewPsia": 2.63
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 3.01,
+          "dewPsia": 3.01
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 3.45,
+          "dewPsia": 3.45
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 3.94,
+          "dewPsia": 3.94
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 4.5,
+          "dewPsia": 4.5
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 5.12,
+          "dewPsia": 5.12
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 5.81,
+          "dewPsia": 5.81
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 6.54,
+          "dewPsia": 6.54
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 7.36,
+          "dewPsia": 7.36
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 8.26,
+          "dewPsia": 8.26
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 9.24,
+          "dewPsia": 9.24
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 10.31,
+          "dewPsia": 10.31
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 11.47,
+          "dewPsia": 11.47
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 12.73,
+          "dewPsia": 12.73
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 14.11,
+          "dewPsia": 14.11
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 15.59,
+          "dewPsia": 15.59
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 17.19,
+          "dewPsia": 17.19
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 18.92,
+          "dewPsia": 18.92
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 20.8,
+          "dewPsia": 20.8
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 22.81,
+          "dewPsia": 22.81
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 24.97,
+          "dewPsia": 24.97
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 27.3,
+          "dewPsia": 27.3
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 29.8,
+          "dewPsia": 29.8
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 32.48,
+          "dewPsia": 32.48
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 35.35,
+          "dewPsia": 35.35
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 38.42,
+          "dewPsia": 38.42
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 41.7,
+          "dewPsia": 41.7
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 45.19,
+          "dewPsia": 45.19
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 48.92,
+          "dewPsia": 48.92
+        }
+      ]
+    },
+    {
+      "id": "R-513A",
+      "name": "R-513A",
+      "chemicalName": "R-1234yf / R-134a (56/44 Azeotrope)",
+      "refrigerantClass": "HFO/HFC Azeotrope",
+      "ashraeSafetyClass": "A1",
+      "epaPressureClass": "Medium-Pressure",
+      "gwp": 631,
+      "odp": 0.0,
+      "cylinderColorHex": "#06B6D4",
+      "cylinderColorName": "Light Blue-Gray",
+      "cylinderThread": "Right-Hand (Standard)",
+      "isA2L": false,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": -20.6,
+      "oilType": "POE",
+      "commonUse": "Non-flammable A1 lower-GWP replacement for R-134a in commercial chillers & refrigeration",
+      "fieldNote": "500-series azeotropic blend (zero temperature glide) offering 56% lower GWP than R-134a while remaining ASHRAE Class A1.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 9.1,
+          "dewPsia": 9.1
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 10.37,
+          "dewPsia": 10.37
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 11.79,
+          "dewPsia": 11.79
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 13.36,
+          "dewPsia": 13.36
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 15.1,
+          "dewPsia": 15.1
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 17.07,
+          "dewPsia": 17.07
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 19.25,
+          "dewPsia": 19.25
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 21.66,
+          "dewPsia": 21.66
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 24.3,
+          "dewPsia": 24.3
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 27.14,
+          "dewPsia": 27.14
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 30.24,
+          "dewPsia": 30.24
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 33.62,
+          "dewPsia": 33.62
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 37.3,
+          "dewPsia": 37.3
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 41.18,
+          "dewPsia": 41.18
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 45.38,
+          "dewPsia": 45.38
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 49.92,
+          "dewPsia": 49.92
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 54.8,
+          "dewPsia": 54.8
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 60.03,
+          "dewPsia": 60.03
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 65.64,
+          "dewPsia": 65.64
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 71.66,
+          "dewPsia": 71.66
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 78.1,
+          "dewPsia": 78.1
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 84.99,
+          "dewPsia": 84.99
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 92.34,
+          "dewPsia": 92.34
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 100.17,
+          "dewPsia": 100.17
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 108.5,
+          "dewPsia": 108.5
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 117.26,
+          "dewPsia": 117.26
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 126.55,
+          "dewPsia": 126.55
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 136.39,
+          "dewPsia": 136.39
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 146.8,
+          "dewPsia": 146.8
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 157.79,
+          "dewPsia": 157.79
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 169.39,
+          "dewPsia": 169.39
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 181.62,
+          "dewPsia": 181.62
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 194.5,
+          "dewPsia": 194.5
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 208.08,
+          "dewPsia": 208.08
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 222.37,
+          "dewPsia": 222.37
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 237.36,
+          "dewPsia": 237.36
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 253.1,
+          "dewPsia": 253.1
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 269.59,
+          "dewPsia": 269.59
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 286.85,
+          "dewPsia": 286.85
+        }
+      ]
+    },
+    {
+      "id": "R-290",
+      "name": "R-290",
+      "chemicalName": "Refrigerant-Grade Propane (HC)",
+      "refrigerantClass": "Hydrocarbon",
+      "ashraeSafetyClass": "A3",
+      "epaPressureClass": "High-Pressure",
+      "gwp": 3,
+      "odp": 0.0,
+      "cylinderColorHex": "#F59E0B",
+      "cylinderColorName": "Small DOT Canister w/ Flammable Label",
+      "cylinderThread": "Specialized / CGA Flammable",
+      "isA2L": false,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": -43.8,
+      "oilType": "POE / Mineral",
+      "commonUse": "Type I standalone commercial reach-in coolers, display cases & ice makers (≤150g charge)",
+      "fieldNote": "Class A3 highly flammable! Exempt from EPA venting ban in SNAP end-uses—never use a standard recovery unit; flush with N2 before brazing.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 16.2,
+          "dewPsia": 16.2
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 18.2,
+          "dewPsia": 18.2
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 20.39,
+          "dewPsia": 20.39
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 22.78,
+          "dewPsia": 22.78
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 25.4,
+          "dewPsia": 25.4
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 28.26,
+          "dewPsia": 28.26
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 31.37,
+          "dewPsia": 31.37
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 34.74,
+          "dewPsia": 34.74
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 38.4,
+          "dewPsia": 38.4
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 42.28,
+          "dewPsia": 42.28
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 46.47,
+          "dewPsia": 46.47
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 50.97,
+          "dewPsia": 50.97
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 55.8,
+          "dewPsia": 55.8
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 60.95,
+          "dewPsia": 60.95
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 66.45,
+          "dewPsia": 66.45
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 72.33,
+          "dewPsia": 72.33
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 78.6,
+          "dewPsia": 78.6
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 85.21,
+          "dewPsia": 85.21
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 92.24,
+          "dewPsia": 92.24
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 99.7,
+          "dewPsia": 99.7
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 107.6,
+          "dewPsia": 107.6
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 115.97,
+          "dewPsia": 115.97
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 124.82,
+          "dewPsia": 124.82
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 134.15,
+          "dewPsia": 134.15
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 144.0,
+          "dewPsia": 144.0
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 154.33,
+          "dewPsia": 154.33
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 165.2,
+          "dewPsia": 165.2
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 176.62,
+          "dewPsia": 176.62
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 188.6,
+          "dewPsia": 188.6
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 201.16,
+          "dewPsia": 201.16
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 214.33,
+          "dewPsia": 214.33
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 228.1,
+          "dewPsia": 228.1
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 242.5,
+          "dewPsia": 242.5
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 257.63,
+          "dewPsia": 257.63
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 273.44,
+          "dewPsia": 273.44
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 289.92,
+          "dewPsia": 289.92
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 307.1,
+          "dewPsia": 307.1
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 324.98,
+          "dewPsia": 324.98
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 343.59,
+          "dewPsia": 343.59
+        }
+      ]
+    },
+    {
+      "id": "R-600a",
+      "name": "R-600a",
+      "chemicalName": "Isobutane (HC)",
+      "refrigerantClass": "Hydrocarbon",
+      "ashraeSafetyClass": "A3",
+      "epaPressureClass": "Medium-Pressure",
+      "gwp": 3,
+      "odp": 0.0,
+      "cylinderColorHex": "#D97706",
+      "cylinderColorName": "Small DOT Canister w/ Flammable Label",
+      "cylinderThread": "Specialized / CGA Flammable",
+      "isA2L": false,
+      "isZeotropic": false,
+      "glideF": 0.0,
+      "boilingPointF": 10.9,
+      "oilType": "Mineral / POE",
+      "commonUse": "Modern Type I domestic household refrigerators & freezers (very small charge ≤150g)",
+      "fieldNote": "Class A3 highly flammable hydrocarbon. Evaporator often operates in slight vacuum below 10.9°F; exempt from Section 608 venting ban in household fridges.",
+      "points": [
+        {
+          "tempF": -40,
+          "bubblePsia": 4.19,
+          "dewPsia": 4.19
+        },
+        {
+          "tempF": -35,
+          "bubblePsia": 4.88,
+          "dewPsia": 4.88
+        },
+        {
+          "tempF": -30,
+          "bubblePsia": 5.67,
+          "dewPsia": 5.67
+        },
+        {
+          "tempF": -25,
+          "bubblePsia": 6.56,
+          "dewPsia": 6.56
+        },
+        {
+          "tempF": -20,
+          "bubblePsia": 7.57,
+          "dewPsia": 7.57
+        },
+        {
+          "tempF": -15,
+          "bubblePsia": 8.46,
+          "dewPsia": 8.46
+        },
+        {
+          "tempF": -10,
+          "bubblePsia": 9.42,
+          "dewPsia": 9.42
+        },
+        {
+          "tempF": -5,
+          "bubblePsia": 10.47,
+          "dewPsia": 10.47
+        },
+        {
+          "tempF": 0,
+          "bubblePsia": 11.6,
+          "dewPsia": 11.6
+        },
+        {
+          "tempF": 5,
+          "bubblePsia": 13.03,
+          "dewPsia": 13.03
+        },
+        {
+          "tempF": 10,
+          "bubblePsia": 14.6,
+          "dewPsia": 14.6
+        },
+        {
+          "tempF": 15,
+          "bubblePsia": 16.32,
+          "dewPsia": 16.32
+        },
+        {
+          "tempF": 20,
+          "bubblePsia": 18.2,
+          "dewPsia": 18.2
+        },
+        {
+          "tempF": 25,
+          "bubblePsia": 20.16,
+          "dewPsia": 20.16
+        },
+        {
+          "tempF": 30,
+          "bubblePsia": 22.29,
+          "dewPsia": 22.29
+        },
+        {
+          "tempF": 35,
+          "bubblePsia": 24.6,
+          "dewPsia": 24.6
+        },
+        {
+          "tempF": 40,
+          "bubblePsia": 27.1,
+          "dewPsia": 27.1
+        },
+        {
+          "tempF": 45,
+          "bubblePsia": 29.72,
+          "dewPsia": 29.72
+        },
+        {
+          "tempF": 50,
+          "bubblePsia": 32.54,
+          "dewPsia": 32.54
+        },
+        {
+          "tempF": 55,
+          "bubblePsia": 35.56,
+          "dewPsia": 35.56
+        },
+        {
+          "tempF": 60,
+          "bubblePsia": 38.8,
+          "dewPsia": 38.8
+        },
+        {
+          "tempF": 65,
+          "bubblePsia": 42.3,
+          "dewPsia": 42.3
+        },
+        {
+          "tempF": 70,
+          "bubblePsia": 46.04,
+          "dewPsia": 46.04
+        },
+        {
+          "tempF": 75,
+          "bubblePsia": 50.04,
+          "dewPsia": 50.04
+        },
+        {
+          "tempF": 80,
+          "bubblePsia": 54.3,
+          "dewPsia": 54.3
+        },
+        {
+          "tempF": 85,
+          "bubblePsia": 58.77,
+          "dewPsia": 58.77
+        },
+        {
+          "tempF": 90,
+          "bubblePsia": 63.52,
+          "dewPsia": 63.52
+        },
+        {
+          "tempF": 95,
+          "bubblePsia": 68.56,
+          "dewPsia": 68.56
+        },
+        {
+          "tempF": 100,
+          "bubblePsia": 73.9,
+          "dewPsia": 73.9
+        },
+        {
+          "tempF": 105,
+          "bubblePsia": 79.47,
+          "dewPsia": 79.47
+        },
+        {
+          "tempF": 110,
+          "bubblePsia": 85.35,
+          "dewPsia": 85.35
+        },
+        {
+          "tempF": 115,
+          "bubblePsia": 91.56,
+          "dewPsia": 91.56
+        },
+        {
+          "tempF": 120,
+          "bubblePsia": 98.1,
+          "dewPsia": 98.1
+        },
+        {
+          "tempF": 125,
+          "bubblePsia": 104.98,
+          "dewPsia": 104.98
+        },
+        {
+          "tempF": 130,
+          "bubblePsia": 112.22,
+          "dewPsia": 112.22
+        },
+        {
+          "tempF": 135,
+          "bubblePsia": 119.82,
+          "dewPsia": 119.82
+        },
+        {
+          "tempF": 140,
+          "bubblePsia": 127.8,
+          "dewPsia": 127.8
+        },
+        {
+          "tempF": 145,
+          "bubblePsia": 136.16,
+          "dewPsia": 136.16
+        },
+        {
+          "tempF": 150,
+          "bubblePsia": 144.92,
+          "dewPsia": 144.92
+        }
+      ]
+    }
+  ]
+}

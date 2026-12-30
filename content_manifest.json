@@ -1,0 +1,51 @@
+{
+  "version": "2027.1.0",
+  "schemaVersion": 1,
+  "effectiveDate": "2027-01-01",
+  "releaseNotes": "2027 EPA Section 608 verified bank (1,000 questions, May/Dec 2026 AIM Act & A2L updates, 12-refrigerant NIST PT Chart).",
+  "questionCount": 1000,
+  "files": [
+    {
+      "name": "questions_core",
+      "filename": "questions_core.json",
+      "relativeURL": "questions_core.json",
+      "sha256": "205f5a7f9e83405f58951a35ee55231f471a9ae4257286ca9b21b56b21f2e8cb",
+      "byteCount": 299081
+    },
+    {
+      "name": "questions_type1",
+      "filename": "questions_type1.json",
+      "relativeURL": "questions_type1.json",
+      "sha256": "a84710ad09f3768a9c64b88d3ac876770f280f34b08745382bdeb0248d7b5fba",
+      "byteCount": 300383
+    },
+    {
+      "name": "questions_type2",
+      "filename": "questions_type2.json",
+      "relativeURL": "questions_type2.json",
+      "sha256": "419ff661ff331e119f4cbf3bda8002dc1f2462054c6b9396fb4c812a70fdd4c0",
+      "byteCount": 291505
+    },
+    {
+      "name": "questions_type3",
+      "filename": "questions_type3.json",
+      "relativeURL": "questions_type3.json",
+      "sha256": "45e050395deae95266161ea7ebe126e479efb62811c172d90afaec94ecac8211",
+      "byteCount": 312392
+    },
+    {
+      "name": "pt_chart_refrigerants",
+      "filename": "pt_chart_refrigerants.json",
+      "relativeURL": "pt_chart_refrigerants.json",
+      "sha256": "8f6142460d9655db87d12fb33d686fdbd9960ed50169fe87aada1d0d2418c4ea",
+      "byteCount": 57445
+    },
+    {
+      "name": "field_reference_guides",
+      "filename": "field_reference_guides.json",
+      "relativeURL": "field_reference_guides.json",
+      "sha256": "8dd85440ba544e5f4f5340fabffcb48755296c2f6af42b3596182775fa9934be",
+      "byteCount": 10774
+    }
+  ]
+}

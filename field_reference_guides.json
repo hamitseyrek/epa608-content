@@ -1,0 +1,245 @@
+{
+  "guides": [
+    {
+      "id": "evacuation_table1",
+      "category": "Evacuation Levels",
+      "title": "Table 1 — Required Levels of Evacuation",
+      "subtitle": "40 CFR § 82.156 (Except Small Appliances & MVACs)",
+      "citation": "40 CFR § 82.156(a)(2)",
+      "summary": "Technicians must evacuate regulated appliances to these vacuum levels (inches of Hg relative to 29.9 in. Hg standard atmospheric pressure) before opening for maintenance, service, repair, or disposal.",
+      "badge": "HIGH EXAM WEIGHT",
+      "rows": [
+        {
+          "label": "Very High-Pressure (e.g., R-13, R-503)",
+          "primaryValue": "0 in. Hg",
+          "secondaryValue": "Pre-1993: 0 in. Hg",
+          "note": "Saturation pressure > 355 psia at 104°F"
+        },
+        {
+          "label": "High-Pressure (< 200 lbs) — R-410A, R-22, R-454B",
+          "primaryValue": "0 in. Hg",
+          "secondaryValue": "Pre-1993: 0 in. Hg",
+          "note": "Applies to full appliance or isolated component < 200 lbs"
+        },
+        {
+          "label": "High-Pressure (≥ 200 lbs) — R-410A, R-22, R-404A",
+          "primaryValue": "10 in. Hg",
+          "secondaryValue": "Pre-1993: 4 in. Hg",
+          "note": "Wait a few minutes after reaching vacuum to confirm no pressure rebound"
+        },
+        {
+          "label": "Medium-Pressure (< 200 lbs) — R-134a, R-12, R-500",
+          "primaryValue": "10 in. Hg",
+          "secondaryValue": "Pre-1993: 4 in. Hg",
+          "note": "Saturation pressure 45–170 psia at 104°F"
+        },
+        {
+          "label": "Medium-Pressure (≥ 200 lbs) — R-134a, R-12, R-500",
+          "primaryValue": "15 in. Hg",
+          "secondaryValue": "Pre-1993: 4 in. Hg",
+          "note": "Deepest inches-Hg requirement in Table 1"
+        },
+        {
+          "label": "Low-Pressure Chillers — R-123, R-11, R-1233zd",
+          "primaryValue": "25 mm Hg abs",
+          "secondaryValue": "Pre-1993: 25 mm Hg abs",
+          "note": "Absolute millimeters of mercury (~29 in. Hg vac), NOT 25 in. Hg!"
+        },
+        {
+          "label": "Small Appliances (≤ 5 lbs, Type I)",
+          "primaryValue": "90% / 80% / 4\" Hg",
+          "secondaryValue": "Pre-1993: 80%",
+          "note": "Post-1993: 90% compressor working, 80% not working, or 4 in. Hg vac"
+        }
+      ]
+    },
+    {
+      "id": "leak_rates",
+      "category": "Leak Repair",
+      "title": "Mandatory Leak Rate Thresholds",
+      "subtitle": "40 CFR § 82.157 & 2026 AIM Act (40 CFR Part 84)",
+      "citation": "40 CFR § 82.157 & 40 CFR Part 84, Subpart C (§ 84.106)",
+      "summary": "When an appliance exceeds its annualized leak rate threshold, leaks must be repaired within 30 days (120 days for IPR shutdown) and verified with an initial and 10-day follow-up test.",
+      "badge": "2026 AIM ACT UPDATE",
+      "rows": [
+        {
+          "label": "Comfort Cooling Appliances",
+          "primaryValue": "10% / year",
+          "secondaryValue": "30-day repair",
+          "note": "Annual leak inspection required after repair until 1 year compliant"
+        },
+        {
+          "label": "Commercial Refrigeration",
+          "primaryValue": "20% / year",
+          "secondaryValue": "30-day repair",
+          "note": "Quarterly inspection if ≥ 500 lbs; annual if < 500 lbs"
+        },
+        {
+          "label": "Industrial Process Refrigeration (IPR)",
+          "primaryValue": "30% / year",
+          "secondaryValue": "30d (120d shutdown)",
+          "note": "Quarterly inspection if ≥ 500 lbs; annual if < 500 lbs"
+        },
+        {
+          "label": "Classic Section 608 Charge Threshold",
+          "primaryValue": "≥ 50 lbs",
+          "secondaryValue": "40 CFR § 82.157",
+          "note": "Applies to ODS (CFC/HCFC) appliances"
+        },
+        {
+          "label": "2026 AIM Act ER&R Charge Threshold",
+          "primaryValue": "≥ 15 lbs",
+          "secondaryValue": "Eff. Jan 1, 2026",
+          "note": "Applies to HFCs/substitutes with GWP > 53 (excludes residential/light-commercial unitary AC and road/intermodal TRUs)"
+        },
+        {
+          "label": "Chronically Leaking Appliance Report",
+          "primaryValue": "≥ 125% / year",
+          "secondaryValue": "Due March 1",
+          "note": "Must report efforts to identify and repair leaks to EPA"
+        },
+        {
+          "label": "Retrofit or Retirement Timeline",
+          "primaryValue": "12 Months",
+          "secondaryValue": "Plan within 30 days",
+          "note": "Required if leaks cannot be repaired below threshold within 30 days"
+        }
+      ]
+    },
+    {
+      "id": "ashrae_34_a2l",
+      "category": "A2L & Safety",
+      "title": "ASHRAE 34 Safety & A2L Field Rules",
+      "subtitle": "R-454B, R-32, R-1234yf & Flammable Refrigerant Handling",
+      "citation": "ASHRAE Standard 34 / UL 60335-2-40",
+      "summary": "ASHRAE Standard 34 classifies refrigerants by Toxicity (A = lower, B = higher) and Flammability (1 = none, 2L = mildly flammable, 2 = flammable, 3 = higher flammability).",
+      "badge": "NEW FOR 2027",
+      "rows": [
+        {
+          "label": "Class A1 — Non-Flammable, Lower Toxicity",
+          "primaryValue": "R-410A, R-22, R-134a",
+          "secondaryValue": "Standard RH thread",
+          "note": "No flame propagation; still an asphyxiation hazard in confined spaces"
+        },
+        {
+          "label": "Class A2L — Mildly Flammable, Lower Toxicity",
+          "primaryValue": "R-454B, R-32, R-1234yf",
+          "secondaryValue": "Red Band • LH Thread",
+          "note": "Burning velocity ≤ 10 cm/s; requires spark-free recovery, LH adapter & PRV (no fusible plug)"
+        },
+        {
+          "label": "Class A3 — Higher Flammability (Hydrocarbons)",
+          "primaryValue": "R-290, R-600a, R-441A",
+          "secondaryValue": "Vent Exempt (SNAP)",
+          "note": "Small charge limits (≤150g); flush with N2 before brazing; never use standard recovery machine"
+        },
+        {
+          "label": "Class B1 — Higher Toxicity, Non-Flammable",
+          "primaryValue": "R-123, R-514A",
+          "secondaryValue": "ASHRAE 15 Room",
+          "note": "Requires refrigerant-specific leak detector/alarm (OEL ~50 ppm) and mechanical exhaust"
+        },
+        {
+          "label": "Class B2L — Higher Toxicity, Mildly Flammable",
+          "primaryValue": "R-717 (Ammonia)",
+          "secondaryValue": "Industrial Only",
+          "note": "Exempt from Section 608 venting prohibition; strict OSHA/EPA RMP safety rules"
+        }
+      ]
+    },
+    {
+      "id": "recovery_cylinders",
+      "category": "Cylinders & DOT",
+      "title": "Recovery Cylinder & Pressure Rules",
+      "subtitle": "DOT 49 CFR & EPA Equipment Standards",
+      "citation": "DOT 49 CFR / 40 CFR § 82.158",
+      "summary": "Safe recovery and transport depend on proper DOT-approved refillable tanks, weight monitoring, and strict non-mixing discipline.",
+      "badge": "CORE MUST-KNOW",
+      "rows": [
+        {
+          "label": "Recovery Tank Color Code",
+          "primaryValue": "Gray Body / Yellow Top",
+          "secondaryValue": "A2L adds Red Band",
+          "note": "Only refillable DOT 4BA or 4BW cylinders may be used for recovery"
+        },
+        {
+          "label": "Maximum Liquid Fill Capacity",
+          "primaryValue": "80% Maximum",
+          "secondaryValue": "Scale or Float Switch",
+          "note": "20% vapor headroom prevents hydrostatic rupture from thermal expansion"
+        },
+        {
+          "label": "Hydrostatic Pressure Retest Interval",
+          "primaryValue": "Every 5 Years",
+          "secondaryValue": "Stamped on Collar",
+          "note": "Never fill or transport an out-of-date or visibly corroded cylinder"
+        },
+        {
+          "label": "High-Pressure Tank Service Rating (R-410A / R-454B)",
+          "primaryValue": "≥ 400 psig",
+          "secondaryValue": "DOT 4BA400 / 4BW400",
+          "note": "Standard 260 psig R-22 cylinders are unsafe for R-410A, R-32, or R-454B"
+        },
+        {
+          "label": "Disposable Cylinders (DOT 39)",
+          "primaryValue": "NEVER Refill",
+          "secondaryValue": "Evacuate to 0 psig",
+          "note": "Before recycling scrap DOT-39 tanks, recover to 0 psig and puncture/render useless"
+        },
+        {
+          "label": "Low-Pressure Chiller Leak Test & Rupture Disk",
+          "primaryValue": "Max 10 psig / Burst 15",
+          "secondaryValue": "Type III Critical",
+          "note": "Never exceed 10 psig when leak-testing a low-pressure chiller; rupture disk blows at 15 psig"
+        }
+      ]
+    },
+    {
+      "id": "compliance_3rs",
+      "category": "EPA Compliance",
+      "title": "The 3 R's, Pressure Classes & Records",
+      "subtitle": "Clean Air Act Title VI & AHRI Standard 700",
+      "citation": "40 CFR § 82.152 & § 82.166",
+      "summary": "Know the legal boundary between recovering, recycling, and reclaiming refrigerant—plus EPA's 104°F pressure classification brackets and record retention timelines.",
+      "badge": "CORE & UNIVERSAL",
+      "rows": [
+        {
+          "label": "Recover",
+          "primaryValue": "Remove Only",
+          "secondaryValue": "No Testing Needed",
+          "note": "Remove refrigerant in any condition and store in an external cylinder"
+        },
+        {
+          "label": "Recycle",
+          "primaryValue": "Clean for Reuse",
+          "secondaryValue": "Same Owner Only",
+          "note": "Reduce oil, acid, moisture & particulates; may not be resold to a new owner"
+        },
+        {
+          "label": "Reclaim",
+          "primaryValue": "AHRI 700 Purity",
+          "secondaryValue": "EPA Certified Facility",
+          "note": "Reprocessed & chemically verified to virgin specs; legal for resale to any buyer"
+        },
+        {
+          "label": "EPA Pressure Classes (at 104°F / 40°C)",
+          "primaryValue": "<45 | 45–170 | 170–355 | >355",
+          "secondaryValue": "psia (Low/Med/High/V-High)",
+          "note": "R-123 = Low; R-134a = Medium; R-22/R-410A/R-454B = High; R-13/R-744 = Very High"
+        },
+        {
+          "label": "Service & Leak Record Retention",
+          "primaryValue": "3 Years Minimum",
+          "secondaryValue": "Owner & Technician",
+          "note": "Includes disposal records, leak calculations, verification tests, and recovery logs"
+        },
+        {
+          "label": "Certification Expiration & Whistleblower Award",
+          "primaryValue": "Never Expires",
+          "secondaryValue": "Up to $10,000 Award",
+          "note": "EPA 608 certifications do not expire; Clean Air Act violations carry steep daily federal fines"
+        }
+      ]
+    }
+  ]
+}
